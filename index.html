@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Royal Hotels - Hotel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Royal<span>Hotels.</span></div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#hotels">Hotels</a>
+            <a href="#suggestions">Suggestions</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Stay</h1>
+            <p>Discover comfortable hotels.</p>
+
+            <div class="search-box">
+                <input type="text" id="searchInput"
+                    placeholder="Enter hotel name or location...">
+
+                <button onclick="searchHotels()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotel Listing -->
+    <section class="hotel-section" id="hotels">
+
+        <div class="section-heading">
+            <div>
+                <h2>Explore Hotels</h2>
+                <p>Find the best hotels for your stay.</p>
+            </div>
+            <span id="hotelCount"></span>
+        </div>
+
+        <div class="hotel-container" id="hotelContainer">
+            <!-- Hotels will appear here -->
+        </div>
+
+        <p id="noResult">No hotels found. Try another location.</p>
+
+    </section>
+
+    <!-- Hotel Suggestions -->
+    <section class="suggestion-section" id="suggestions">
+
+        <h2>Recommended Hotels</h2>
+        <p>Some popular hotels you may like.</p>
+
+        <div class="suggestion-container">
+
+            <div class="suggestion-card">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600">
+                <h3>Luxury Stay</h3>
+                <p>Premium comfort and beautiful rooms.</p>
+            </div>
+
+            <div class="suggestion-card">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600">
+                <h3>Royal Comfort</h3>
+                <p>Enjoy a relaxing and peaceful stay.</p>
+            </div>
+
+            <div class="suggestion-card">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600">
+                <h3>Holiday Resort</h3>
+                <p>Perfect place for your holidays.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StayFinder. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
